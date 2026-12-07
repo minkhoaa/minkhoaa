@@ -1,7 +1,10 @@
-# Tu Minh Khoa
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.png" />
+  <img alt="Tu Minh Khoa — Software Engineer: Distributed Backend, AI Agents & Systems Tooling" src="./assets/profile-banner-dark.png" width="100%" />
+</picture>
 
-**Software Engineer — Distributed Backend, AI Agents & Systems Tooling**  
-Building distributed .NET 10 / Python backends, AI agents, and Rust / TypeScript systems tooling. VNUHCM-UIT Software Engineering '27 · Previously Software Engineer at TISOHA Software Solutions (`Dec 2025 – Sep 2026`), Ho Chi Minh City.
+Building distributed `.NET 10` / Python backends, AI agents, and Rust / TypeScript systems tooling. VNUHCM-UIT Software Engineering '27 · Previously Software Engineer at TISOHA Software Solutions (`Dec 2025 – Sep 2026`), Ho Chi Minh City.
 
 ---
 
