@@ -124,7 +124,7 @@
 <table>
   <tr>
     <td>
-      <h4><a href="https://github.com/minkhoaa/tau-agent">tau-agent — Deterministic Rust AI Coding Agent Runtime</a> <code>Solo Project · 92 Commits · pending initial push</code></h4>
+      <h4><a href="https://github.com/minkhoaa/tau-agent">tau-agent — Deterministic Rust AI Coding Agent Runtime</a> <code>Solo Project · 92 Commits</code></h4>
       <p>10-crate Rust coding agent compiled into a single stripped <code>11.37 MiB</code> <code>tau</code>/<code>taud</code> binary (<code>124.5k</code> <code>.rs</code> LOC) with deterministic SQLite state, shadow Git rollbacks, and Linux PTY process-group isolation.</p>
       <ul>
         <li><strong>Determinism &amp; Instant Rewind:</strong> SQLite STRICT WAL with BLAKE3 KV-cache prefix locking, <code>zstd</code> transform ledger, and pure-Rust <code>.tau/shadow.git</code> SHA-1 checkpoints without spawning CLI <code>git</code>.</li>
