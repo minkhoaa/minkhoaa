@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117,24243e,302b63&height=200&section=header&text=Tu%20Minh%20Khoa&fontSize=50&fontColor=c9d1d9&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%94%20Distributed%20Backend%2C%20AI%20Systems%20%26%20Rust%2FTS%20Tooling%20%7C%20HCMC&descAlignY=55&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:24243e,100:302b63&height=200&section=header&text=Tu%20Minh%20Khoa&fontSize=50&fontColor=c9d1d9&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Distributed%20Backend%20%7C%20AI%20Systems%20%7C%20HCMC&descAlignY=57&descAlign=50" width="100%" alt="Tu Minh Khoa Header Banner" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=minkhoaa&style=flat-square&color=1F222E&label=profile+views" alt="Profile Views" />
@@ -9,7 +9,7 @@
   &nbsp;
   <img src="https://img.shields.io/badge/Role-Software_Engineer_%7C_Backend_%26_Systems-21262d?style=flat-square" alt="Role" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Prev_@-TISOHA_(Dec_2025--Sep_2026)-21262d?style=flat-square" alt="Previously at TISOHA" />
+  <img src="https://img.shields.io/badge/Experience-TISOHA_(Dec_2025--Sep_2026)-21262d?style=flat-square" alt="Experience at TISOHA" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=minkhoaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=github_dark&hide_border=true" height="150" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=minkhoaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=github_dark&hide_border=true&disable_animations=true" height="150" alt="Top Languages" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" height="150" alt="Coding" />
 </div>
@@ -29,9 +29,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 10" />&nbsp;
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />&nbsp;
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />&nbsp;
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />&nbsp;
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />&nbsp;
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />&nbsp;
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />&nbsp;
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />&nbsp;
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />&nbsp;
@@ -55,7 +55,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Qdrant-DC2626?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />&nbsp;
-  <img src="https://img.shields.io/badge/pgvector-HNSW-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector HNSW" />&nbsp;
+  <img src="https://img.shields.io/badge/pgvector_HNSW-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector HNSW" />&nbsp;
   <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />&nbsp;
   <img src="https://img.shields.io/badge/Google_OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OR-Tools" />&nbsp;
   <img src="https://img.shields.io/badge/Pydantic_v2-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic v2" />&nbsp;
@@ -169,27 +169,27 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/minkhoaa/oh-my-tui">oh-my-tui — Zero-Build TUI Presentation Cockpit</a> <code>Solo · npm v0.1.2</code></h4>
-      <p>Published presentation-only TUI cockpit docking alongside the Pi coding agent via acyclic <code>HStack</code> layout and <code>7</code> visual presets.</p>
+      <h4><a href="https://github.com/minkhoaa/oh-my-tui">oh-my-tui</a> <code>npm v0.1.2</code></h4>
+      <p>Zero-build TypeScript presentation TUI cockpit docking alongside the Pi coding agent via acyclic <code>HStack</code> layout and <code>7</code> visual presets.</p>
       <ul>
         <li><strong>npm Signal:</strong> Published on <a href="https://www.npmjs.com/package/oh-my-tui">npm</a> (<code>v0.1.2</code>, <code>794</code> downloads/30d).</li>
-        <li><strong>Frame Speed &amp; Guards:</strong> <code>MotionCoordinator</code> sustaining <strong>0.066 ms</strong> frame median, <code>chafa-wasm</code> ANSI art rasterizer, and fail-closed native host guards.</li>
-        <li><strong>Verified Quality:</strong> <code>721/721</code> unit + <code>267/267</code> host-compat tests.</li>
+        <li><strong>Motion &amp; Guards:</strong> <code>MotionCoordinator</code> sustaining <strong>0.066 ms</strong> frame median, <code>chafa-wasm</code> ANSI rasterizer, and fail-closed host guards.</li>
+        <li><strong>Verified Quality:</strong> <code>721/721</code> unit + <code>267/267</code> host-compat tests with zero native build step.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-21262d?style=flat&logo=typescript&logoColor=8b949e" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Node.js_22+-21262d?style=flat&logo=nodedotjs&logoColor=8b949e" alt="Node.js 22+" />
+        <img src="https://img.shields.io/badge/Node.js_22%2B-21262d?style=flat&logo=nodedotjs&logoColor=8b949e" alt="Node.js 22+" />
         <img src="https://img.shields.io/badge/chafa--wasm-21262d?style=flat" alt="chafa-wasm" />
         <img src="https://img.shields.io/badge/npm-21262d?style=flat&logo=npm&logoColor=8b949e" alt="npm" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/minkhoaa/ktube">ktube — Ad-Free InnerTube BFF &amp; HLS Web Client</a> <code>Solo · 57 Commits</code></h4>
-      <p>Self-hostable YouTube client pairing a Bun + Express 5 InnerTube BFF with a DOM-reparented Preact 11 + Hls.js SPA across <code>7</code> keep-alive views.</p>
+      <h4><a href="https://github.com/minkhoaa/ktube">ktube</a> <code>Solo · 57 Commits</code></h4>
+      <p>Ad-free YouTube web client pairing a Bun + Express 5 InnerTube BFF with a DOM-reparented Preact 11 + Hls.js SPA across <code>7</code> views.</p>
       <ul>
-        <li><strong>Dual BFF &amp; Caching:</strong> Dual <code>WEB</code>/<code>VISIONOS</code> InnerTube clients, <code>14</code> O(1) LRU caches with upstream TTL caps, and SSRF allowlist range proxy.</li>
-        <li><strong>HLS Streaming:</strong> On-the-fly master manifest rewriting prioritizing <code>vi</code> captions and Preact persistent media playback.</li>
-        <li><strong>Verified Quality:</strong> <code>35/35</code> offline tests (<code>+ 18</code> live-gated), <code>0</code> TS errors across <code>56</code> files, <code>254 ms</code> Vite build.</li>
+        <li><strong>Dual BFF &amp; Caching:</strong> <code>WEB</code>/<code>VISIONOS</code> InnerTube clients, <code>14</code> O(1) LRU caches with upstream TTL caps, and SSRF allowlist proxy.</li>
+        <li><strong>HLS Streaming:</strong> Live master manifest rewriting prioritizing <code>vi</code> captions and persistent Preact + Hls.js playback.</li>
+        <li><strong>Verified Quality:</strong> <code>35/35</code> offline tests (<code>+ 18</code> live-gated), <code>0</code> TS errors across <code>56</code> files, <code>254 ms</code> build.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Bun-21262d?style=flat&logo=bun&logoColor=8b949e" alt="Bun" />
@@ -223,40 +223,40 @@
   </tr>
 </table>
 
-### Public Repositories
+### Pinned Flagships
 
 <table>
   <tr>
     <td width="33%">
       <a href="https://github.com/minkhoaa/Project_Langfens_Microservice">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=minkhoaa&repo=Project_Langfens_Microservice&theme=dark&bg_color=0d1117&hide_border=true&title_color=58a6ff&icon_color=8b949e&text_color=8b949e" alt="Project_Langfens_Microservice" />
+        <img src="./assets/pins/langfens.png" width="100%" alt="Project_Langfens_Microservice" />
       </a>
     </td>
     <td width="33%">
       <a href="https://github.com/minkhoaa/peerzee-fullstack">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=minkhoaa&repo=peerzee-fullstack&theme=dark&bg_color=0d1117&hide_border=true&title_color=58a6ff&icon_color=8b949e&text_color=8b949e" alt="peerzee-fullstack" />
+        <img src="./assets/pins/peerzee.png" width="100%" alt="peerzee-fullstack" />
       </a>
     </td>
     <td width="33%">
-      <a href="https://github.com/minkhoaa/kaze-dots">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=minkhoaa&repo=kaze-dots&theme=dark&bg_color=0d1117&hide_border=true&title_color=58a6ff&icon_color=8b949e&text_color=8b949e" alt="kaze-dots" />
+      <a href="https://github.com/minkhoaa/tau-agent">
+        <img src="./assets/pins/tau-agent.png" width="100%" alt="tau-agent" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="33%">
+      <a href="https://github.com/minkhoaa/kaze-dots">
+        <img src="./assets/pins/kaze-dots.png" width="100%" alt="kaze-dots" />
+      </a>
+    </td>
+    <td width="33%">
       <a href="https://github.com/minkhoaa/oh-my-tui">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=minkhoaa&repo=oh-my-tui&theme=dark&bg_color=0d1117&hide_border=true&title_color=58a6ff&icon_color=8b949e&text_color=8b949e" alt="oh-my-tui" />
+        <img src="./assets/pins/oh-my-tui.png" width="100%" alt="oh-my-tui" />
       </a>
     </td>
     <td width="33%">
       <a href="https://github.com/minkhoaa/ktube">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=minkhoaa&repo=ktube&theme=dark&bg_color=0d1117&hide_border=true&title_color=58a6ff&icon_color=8b949e&text_color=8b949e" alt="ktube" />
-      </a>
-    </td>
-    <td width="33%">
-      <a href="https://github.com/minkhoaa/porfolio">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=minkhoaa&repo=porfolio&theme=dark&bg_color=0d1117&hide_border=true&title_color=58a6ff&icon_color=8b949e&text_color=8b949e" alt="Portfolio" />
+        <img src="./assets/pins/ktube.png" width="100%" alt="ktube" />
       </a>
     </td>
   </tr>
@@ -267,29 +267,33 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=minkhoaa&show_icons=true&bg_color=0d1117&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=8b949e" alt="GitHub Stats" />
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=minkhoaa&show_icons=true&card_width=495&disable_animations=true&bg_color=0d1117&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" alt="GitHub Stats" />
     </td>
     <td width="50%">
-      <img src="https://streak-stats.demolab.com/?user=minkhoaa&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=8b949e&dates=484f58&currStreakLabel=8b949e&sideLabels=8b949e" alt="GitHub Streak" />
+      <img src="https://streak-stats.demolab.com/?user=minkhoaa&theme=dark&hide_border=true&background=0d1117&stroke=21262d&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&currStreakLabel=c9d1d9&sideLabels=c9d1d9&disable_animations=true" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/minkhoaa" alt="Tu Minh Khoa's Contribution Chart" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkhoaa/minkhoaa/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minkhoaa/minkhoaa/output/github-snake.svg" />
+    <img alt="Tu Minh Khoa Contribution Snake" src="https://raw.githubusercontent.com/minkhoaa/minkhoaa/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=302b63,24243e,0d1117&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,50:24243e,100:0d1117&height=100&section=footer" width="100%" alt="Tu Minh Khoa Footer Banner" />
 
 <p align="center">
   <a href="https://porfolio-inky-two.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/min-khoaa">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
   </a>
   <a href="https://www.npmjs.com/package/oh-my-tui">
-    <img src="https://img.shields.io/badge/npm-oh--my--tui-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm oh-my-tui" />
+    <img src="https://img.shields.io/badge/npm_Package-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm oh-my-tui" />
   </a>
   <a href="mailto:tukhoa040505@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
